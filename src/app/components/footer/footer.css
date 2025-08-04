@@ -1,0 +1,26 @@
+.footer-bg{
+    background-color: #2C3E50;
+}
+.icon-circle {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  margin: 10px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  transition: all 0.3s ease;
+  font-size: 20px;
+}
+
+.icon-circle:hover {
+  background-color: #1ABC9C;
+  color: white;
+  border-color: #1ABC9C;
+  cursor: pointer;
+}
+.cppy-right-color{
+    background-color: #1A252F;
+}

@@ -1,0 +1,24 @@
+.about-bg{
+    background-color: #1ABC9C !important;
+}
+section{
+    height: 80vh;
+}
+img{
+    height: 250px;
+    width: 250px;
+    
+}
+.glowing-star {
+  animation: glow 1.5s ease-in-out infinite alternate;
+  font-size: 24px; 
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px white, 0 0 10px white, 0 0 15px #ffd700;
+  }
+  to {
+    text-shadow: 0 0 10px white, 0 0 20px #ffd700, 0 0 30px #ffcc00;
+  }
+}

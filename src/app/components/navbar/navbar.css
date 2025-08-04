@@ -1,0 +1,23 @@
+.font{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.navbar-toggler{
+    background-color: white;
+}
+.bg{
+    background-color: #2C3E50;
+}
+.link-design{
+    background-color: #1ABC9C;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.navbar {
+  transition: all 0.5s ease-in-out;
+}
+
+.navbar.shrink {
+  padding: 5px 10px !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}

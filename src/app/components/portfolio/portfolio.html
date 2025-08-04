@@ -1,0 +1,41 @@
+<section class="mt-5 pt-5">
+  <div class="text-center">
+    <h1 class="fw-bolder pt-3" style="color: #2C3E50;">PORTFOLIO COMPONENT</h1>
+
+    <div class="d-flex justify-content-center align-items-center gap-3 pb-3 pt-3">
+      <div style="height: 5px; width: 80px; background-color: #2C3E50"></div>
+      <i class="fa fa-star glowing-star" style="color:#2C3E50;"></i>
+      <div style="height: 5px; width: 80px; background-color: #2C3E50"></div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row">
+      @for (image of images; track image) {
+        <div class="col-sm-12 col-md-6 col-lg-4 p-2">
+          <div class="image-container" (click)="openImage(image)">
+            <img [src]="image" class="w-100" alt="">
+            <div class="overlay">
+              <i class="fa fa-search-plus icon"></i>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+
+@if (selectedImage) {
+<div 
+  class="image-overlay d-flex justify-content-center align-items-center"
+  (click)="closeImage()"
+>
+  <img 
+    [src]="selectedImage" 
+    class="selected-img" 
+    (click)="$event.stopPropagation()" 
+    alt="selected"
+  />
+</div>
+}
+
+</section>
